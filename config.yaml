@@ -656,5 +656,6 @@ litellm_settings:
   success_callbacks: ["langsmith"]
   failure_callbacks: ["langsmith"]
   callbacks: ["langsmith"]
+  drop_params: True
 
 
