@@ -649,6 +649,7 @@ router_settings:
 
 general_settings:
   master_key: "LlnrmvdUt201X3Zwd8BTG2pdDY5044eCgqv8M7DC"
+  always_include_stream_usage: true
 
 litellm_settings:
   telemetry: False
@@ -657,5 +658,6 @@ litellm_settings:
   failure_callbacks: ["langsmith"]
   callbacks: ["langsmith"]
   drop_params: True
+  include_cost_in_streaming_usage: true
 
 
