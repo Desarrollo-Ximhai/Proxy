@@ -5,131 +5,261 @@ model_list:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY1
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY2
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY3
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY4
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY5
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY6
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY7
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY8
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY9
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY10
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY11
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY12
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY13
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY14
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY15
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY15
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY16
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY17
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY18
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY19
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY20
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY21
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY22
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY23
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
   - model_name: gemini-lite
     litellm_params:
       model: gemini-flash-lite-latest
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY24
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
+
 
       
   - model_name: gemini-flash-36
@@ -137,126 +267,226 @@ model_list:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY1
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY2
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY3
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY4
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY5
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY6
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY7
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY8
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY9
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY10
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY11
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY12
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY13
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY14
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY15
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY16
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY17
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY18
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY19
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY20
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY21
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY22
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY23
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY24
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
 
 
@@ -265,127 +495,227 @@ model_list:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY1
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY2
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY3
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY4
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY5
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY6
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY7
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY8
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY9
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY10
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY11
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY12
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY13
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY14
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY15
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY16
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY17
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY18
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY19
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY20
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY21
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY22
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY23
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
   - model_name: gemini-flash
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY24
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
 
   - model_name: gemini-embedding
@@ -393,204 +723,258 @@ model_list:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY1
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY2
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY3
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY4
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY5
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY6
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY7
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY8
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY9
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY10
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY11
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY12
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY13
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY14
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY15
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY16
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY17
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY18
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY19
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY20
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY21
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY22
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY23
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
   - model_name: gemini-embedding
     litellm_params:
       model: gemini-embedding-001
       custom_llm_provider: gemini
       api_key: os.environ/GEMINI_API_KEY24
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0
 
 
-  - model_name: QWEN-3    
-    litellm_params:
-      model: chutes/Qwen/Qwen3-32B-TEE
-      api_key: os.environ/CHUTES_API_KEY
-      allowed_openai_params: ["tools", "tool_choice"] 
-
-  - model_name: QWEN-3.5    
-    litellm_params:
-      model: chutes/Qwen/Qwen3.5-397B-A17B-TEE
-      api_key: os.environ/CHUTES_API_KEY
-      allowed_openai_params: ["tools", "tool_choice"] 
-
-  - model_name: KIMI-K-3   
-    litellm_params:
-      model: chutes/moonshotai/Kimi-K3-TEE
-      api_key: os.environ/CHUTES_API_KEY
-
-  - model_name: GLM-5.2   
-    litellm_params:
-      model: chutes/zai-org/GLM-5.2-TEE
-      api_key: os.environ/CHUTES_API_KEY
-      allowed_openai_params: ["tools", "tool_choice"] 
-
-  - model_name: MiniMax   
-    litellm_params:
-      model: chutes/MiniMaxAI/MiniMax-M2.5-TEE
-      api_key: os.environ/CHUTES_API_KEY
-      allowed_openai_params: ["tools", "tool_choice"] 
-
-  - model_name: DeepSeek   
-    litellm_params:
-      model: chutes/deepseek-ai/DeepSeek-V3.2-TEE
-      api_key: os.environ/CHUTES_API_KEY
-      allowed_openai_params: ["tools", "tool_choice"]   
 
   - model_name: gemini-xcycle
     litellm_params:
       model: gemini-3.8-flash
       custom_llm_provider: gemini
       api_key: os.environ/XCYCLE_KEY
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
   - model_name: gemini-xcycle-37
     litellm_params:
       model: gemini-3.7-flash
       custom_llm_provider: gemini
       api_key: os.environ/XCYCLE_KEY
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
   - model_name: gemini-xcycle-36
     litellm_params:
       model: gemini-3.6-flash
       custom_llm_provider: gemini
       api_key: os.environ/XCYCLE_KEY
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
   - model_name: gemini-xcycle-lite
     litellm_params:
       model: gemini-3.5-flash-lite
       custom_llm_provider: gemini
       api_key: os.environ/XCYCLE_KEY
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
 
 
 
@@ -602,13 +986,21 @@ model_list:
         provider:
           order:
             - "Z.ai"      
-            - "DeepInfra"     
+            - "Parasail"     
           allow_fallbacks: true 
+    model_info:
+      input_cost_per_token: 0.00000015
+      output_cost_per_token: 0.0000005
+      cache_read_input_token_cost: 0.00000003
 
   - model_name: deepseek-ximhai-chat
     litellm_params:
       model: openrouter/deepseek/deepseek-v4-flash-0731
       api_key: os.environ/OPENROUTER_XIMHAI
+    model_info:
+      input_cost_per_token: 0.00000006
+      output_cost_per_token: 0.00000018
+      cache_read_input_token_cost: 0.000000015
 
 
 
@@ -616,11 +1008,19 @@ model_list:
     litellm_params:
       model: openrouter/google/gemini-3.8-flash
       api_key: os.environ/OPENROUTER_XIMHAI
+    model_info:
+      input_cost_per_token: 0.00000075
+      output_cost_per_token: 0.00000375
+      cache_read_input_token_cost: 0.000000075
 
   - model_name: mercury-ximhai-chat
     litellm_params:
       model: openrouter/openai/gpt-oss-120b:nitro
       api_key: os.environ/OPENROUTER_XIMHAI
+    model_info:
+      input_cost_per_token: 0.00000035
+      output_cost_per_token: 0.00000075
+      cache_read_input_token_cost: 0.00000035
 
 
   - model_name: gemini-lite-ximhai
@@ -628,6 +1028,10 @@ model_list:
       model: gemini-3.5-flash-lite
       custom_llm_provider: gemini
       api_key: os.environ/XIMHAI_KEY
+    model_info:
+      input_cost_per_token: 0.0000003
+      output_cost_per_token: 0.0000025
+      cache_read_input_token_cost: 0.00000003
 
 
 
